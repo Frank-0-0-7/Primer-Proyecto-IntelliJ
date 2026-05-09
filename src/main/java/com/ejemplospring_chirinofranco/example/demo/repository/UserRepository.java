@@ -1,6 +1,6 @@
-package com.ejemplospring.example.demo.repository;
+package com.ejemplospring_chirinofranco.example.demo.repository;
 
-import com.ejemplospring.example.demo.model.User;
+import com.ejemplospring_chirinofranco.example.demo.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

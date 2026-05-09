@@ -1,6 +1,6 @@
-package com.ejemplospring.example.demo.service;
+package com.ejemplospring_chirinofranco.example.demo.service;
 
-import com.ejemplospring.example.demo.model.User;
+import com.ejemplospring_chirinofranco.example.demo.model.User;
 import java.util.List;
 
 public interface UserService {

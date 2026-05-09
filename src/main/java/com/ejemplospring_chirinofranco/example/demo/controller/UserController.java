@@ -1,7 +1,7 @@
-package com.ejemplospring.example.demo.controller;
+package com.ejemplospring_chirinofranco.example.demo.controller;
 
-import com.ejemplospring.example.demo.model.User;
-import com.ejemplospring.example.demo.service.UserService;
+import com.ejemplospring_chirinofranco.example.demo.model.User;
+import com.ejemplospring_chirinofranco.example.demo.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;

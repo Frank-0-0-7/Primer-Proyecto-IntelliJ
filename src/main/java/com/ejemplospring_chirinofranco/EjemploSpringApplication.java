@@ -1,4 +1,4 @@
-package com.ejemplospring;
+package com.ejemplospring_chirinofranco;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

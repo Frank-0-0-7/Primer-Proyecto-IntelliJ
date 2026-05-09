@@ -1,4 +1,4 @@
-package com.ejemplospring.example.demo.model;
+package com.ejemplospring_chirinofranco.example.demo.model;
 
 import jakarta.persistence.*;
 

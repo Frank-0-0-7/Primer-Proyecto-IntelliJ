@@ -1,7 +1,7 @@
-package com.ejemplospring.example.demo.service;
+package com.ejemplospring_chirinofranco.example.demo.service;
 
-import com.ejemplospring.example.demo.model.User;
-import com.ejemplospring.example.demo.repository.UserRepository;
+import com.ejemplospring_chirinofranco.example.demo.model.User;
+import com.ejemplospring_chirinofranco.example.demo.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.List;

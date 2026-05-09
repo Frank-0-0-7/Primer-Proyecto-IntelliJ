@@ -1,0 +1,15 @@
+### Test de creación de usuario
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "name":"John Doe",
+  "email":"john@example.com"
+}
+
+
+###
+
+
+### Obtener todos los usuarios
+GET http://localhost:8080/api/users
